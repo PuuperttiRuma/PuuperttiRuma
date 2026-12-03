@@ -15,4 +15,28 @@ Full Stack Developer from Jyväskylä.
 <!---
 ### Coursework
 - [Boot.dev](https://www.boot.dev/u/puuperttiruma). Online Backend Development Bootcamp.
+
+Braindump:
+- Fullstack OPEN
+- GameJamit
+- MuseoAR, Gamelab, Sepia
+- Web käyttöliittymät
+- Kivat emojit osioihin
+- 100 days of code projekit
+- rename nvim repo
+- Vuosiluvut repoihin (näkee, että olen tehnyt tätä vuosia)
+- Buutin tehtävät
+- BootDevin projektit (vain valmiit)
+  - bookbot
+  - asteroids
+  - webscraper (kesken)
+  - ai-code-agent (kesken)
+- Kesken jääneet projektit
+  - openlayers
+  - receipt parser
+  - insulaskuri
+  - amigos code spring-boot
+  - TournamentTracker (joku C# kurssi. tais olla vähä tylsä tj.)
+  - 100 days of python
+  - treeniapp
 --->
